@@ -1,5 +1,5 @@
-# COURSENAME
-This is the repository for the LinkedIn Learning course `course-name`. The full course is available from [LinkedIn Learning][lil-course-url].
+# MCP Apps with Claude Code: Build an Interactive Analytics Dashboard
+This is the repository for the LinkedIn Learning course `MCP Apps with Claude Code: Build an Interactive Analytics Dashboard'. The full course is available from [LinkedIn Learning][lil-course-url].
 
 ![course-name-alt-text][lil-thumbnail-url] 
 
