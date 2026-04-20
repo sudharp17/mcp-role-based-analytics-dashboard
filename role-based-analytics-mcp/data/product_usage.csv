@@ -1,0 +1,193 @@
+month,plan,feature,total_events,unique_users,avg_session_minutes
+2024-01,Starter,Dashboard,178,87,10.8
+2024-01,Starter,Reports,153,75,9.2
+2024-01,Starter,Exports,100,45,5.4
+2024-01,Starter,Admin Panel,33,14,11.7
+2024-01,Growth,Dashboard,723,300,10.3
+2024-01,Growth,Reports,607,278,8.1
+2024-01,Growth,API Access,419,195,6.3
+2024-01,Growth,Exports,501,206,10.3
+2024-01,Growth,Integrations,236,105,10.4
+2024-01,Growth,Admin Panel,135,49,2.5
+2024-01,Enterprise,Dashboard,3595,969,5.1
+2024-01,Enterprise,Reports,2436,906,6.8
+2024-01,Enterprise,API Access,1769,658,9.0
+2024-01,Enterprise,Exports,1862,801,13.5
+2024-01,Enterprise,Integrations,955,420,10.0
+2024-01,Enterprise,Admin Panel,705,213,11.0
+2024-01,Starter,Dashboard,177,77,5.1
+2024-01,Starter,Reports,151,79,6.8
+2024-01,Starter,Exports,139,51,2.8
+2024-01,Starter,Admin Panel,36,19,14.3
+2024-01,Growth,Dashboard,903,254,4.8
+2024-01,Growth,Reports,675,316,2.7
+2024-01,Growth,API Access,373,199,12.2
+2024-01,Growth,Exports,423,223,9.2
+2024-01,Growth,Integrations,248,111,5.0
+2024-01,Growth,Admin Panel,177,73,9.7
+2024-01,Enterprise,Dashboard,2732,1490,14.8
+2024-01,Enterprise,Reports,2438,1103,3.4
+2024-01,Enterprise,API Access,1719,489,6.7
+2024-01,Enterprise,Exports,2007,751,2.2
+2024-01,Enterprise,Integrations,815,292,7.5
+2024-01,Enterprise,Admin Panel,507,187,7.8
+2024-03,Starter,Dashboard,188,83,7.9
+2024-03,Starter,Reports,142,67,11.5
+2024-03,Starter,Exports,139,51,5.9
+2024-03,Starter,Admin Panel,42,12,15.0
+2024-03,Growth,Dashboard,911,308,3.4
+2024-03,Growth,Reports,694,248,13.7
+2024-03,Growth,API Access,371,131,3.6
+2024-03,Growth,Exports,503,200,11.3
+2024-03,Growth,Integrations,228,100,5.8
+2024-03,Growth,Admin Panel,160,61,12.3
+2024-03,Enterprise,Dashboard,2537,1292,13.4
+2024-03,Enterprise,Reports,2449,1135,7.6
+2024-03,Enterprise,API Access,1732,574,12.8
+2024-03,Enterprise,Exports,1727,802,6.1
+2024-03,Enterprise,Integrations,832,315,14.4
+2024-03,Enterprise,Admin Panel,644,236,3.2
+2024-03,Starter,Dashboard,166,77,11.7
+2024-03,Starter,Reports,151,52,2.8
+2024-03,Starter,Exports,141,49,10.7
+2024-03,Starter,Admin Panel,38,18,14.2
+2024-03,Growth,Dashboard,775,386,2.7
+2024-03,Growth,Reports,585,231,3.3
+2024-03,Growth,API Access,401,132,8.3
+2024-03,Growth,Exports,546,177,9.2
+2024-03,Growth,Integrations,203,85,4.9
+2024-03,Growth,Admin Panel,155,65,12.0
+2024-03,Enterprise,Dashboard,3146,1304,9.2
+2024-03,Enterprise,Reports,2504,1035,11.0
+2024-03,Enterprise,API Access,1217,531,11.9
+2024-03,Enterprise,Exports,2103,666,4.4
+2024-03,Enterprise,Integrations,771,388,2.9
+2024-03,Enterprise,Admin Panel,657,296,3.2
+2024-04,Starter,Dashboard,202,75,7.9
+2024-04,Starter,Reports,138,57,6.2
+2024-04,Starter,Exports,141,50,13.5
+2024-04,Starter,Admin Panel,34,18,2.6
+2024-04,Growth,Dashboard,666,310,7.5
+2024-04,Growth,Reports,667,245,4.8
+2024-04,Growth,API Access,401,147,3.4
+2024-04,Growth,Exports,514,200,8.9
+2024-04,Growth,Integrations,221,82,14.8
+2024-04,Growth,Admin Panel,131,54,14.3
+2024-04,Enterprise,Dashboard,3320,1358,5.8
+2024-04,Enterprise,Reports,2035,958,7.6
+2024-04,Enterprise,API Access,1277,609,5.0
+2024-04,Enterprise,Exports,1842,780,6.6
+2024-04,Enterprise,Integrations,862,403,7.7
+2024-04,Enterprise,Admin Panel,590,189,6.1
+2024-05,Starter,Dashboard,194,76,10.3
+2024-05,Starter,Reports,146,60,14.6
+2024-05,Starter,Exports,104,58,8.0
+2024-05,Starter,Admin Panel,43,14,7.7
+2024-05,Growth,Dashboard,673,309,7.2
+2024-05,Growth,Reports,532,303,11.7
+2024-05,Growth,API Access,355,182,3.0
+2024-05,Growth,Exports,505,194,4.5
+2024-05,Growth,Integrations,266,88,14.5
+2024-05,Growth,Admin Panel,169,52,3.3
+2024-05,Enterprise,Dashboard,2707,1004,4.0
+2024-05,Enterprise,Reports,2648,756,14.4
+2024-05,Enterprise,API Access,1576,589,9.3
+2024-05,Enterprise,Exports,1857,785,13.5
+2024-05,Enterprise,Integrations,951,447,6.2
+2024-05,Enterprise,Admin Panel,713,217,7.7
+2024-06,Starter,Dashboard,197,85,12.4
+2024-06,Starter,Reports,165,59,3.0
+2024-06,Starter,Exports,118,36,6.8
+2024-06,Starter,Admin Panel,36,17,14.7
+2024-06,Growth,Dashboard,668,335,7.0
+2024-06,Growth,Reports,660,314,11.6
+2024-06,Growth,API Access,326,192,9.4
+2024-06,Growth,Exports,420,202,8.5
+2024-06,Growth,Integrations,283,93,12.5
+2024-06,Growth,Admin Panel,181,79,3.1
+2024-06,Enterprise,Dashboard,3175,923,11.2
+2024-06,Enterprise,Reports,2871,971,9.9
+2024-06,Enterprise,API Access,1418,725,7.0
+2024-06,Enterprise,Exports,1997,784,2.7
+2024-06,Enterprise,Integrations,947,330,6.3
+2024-06,Enterprise,Admin Panel,613,226,5.3
+2024-07,Starter,Dashboard,228,98,9.8
+2024-07,Starter,Reports,137,50,10.6
+2024-07,Starter,Exports,140,43,10.5
+2024-07,Starter,Admin Panel,42,13,11.2
+2024-07,Growth,Dashboard,667,329,10.4
+2024-07,Growth,Reports,596,208,11.1
+2024-07,Growth,API Access,471,199,13.9
+2024-07,Growth,Exports,401,208,8.6
+2024-07,Growth,Integrations,193,86,14.4
+2024-07,Growth,Admin Panel,149,72,4.5
+2024-07,Enterprise,Dashboard,3599,992,5.8
+2024-07,Enterprise,Reports,2676,963,9.0
+2024-07,Enterprise,API Access,1643,607,10.6
+2024-07,Enterprise,Exports,2071,762,9.8
+2024-07,Enterprise,Integrations,775,302,11.0
+2024-07,Enterprise,Admin Panel,629,288,11.4
+2024-08,Starter,Dashboard,163,74,11.4
+2024-08,Starter,Reports,190,67,11.8
+2024-08,Starter,Exports,133,41,5.1
+2024-08,Starter,Admin Panel,47,18,13.8
+2024-08,Growth,Dashboard,702,348,9.4
+2024-08,Growth,Reports,624,290,12.1
+2024-08,Growth,API Access,400,153,4.1
+2024-08,Growth,Exports,422,202,13.3
+2024-08,Growth,Integrations,197,95,6.8
+2024-08,Growth,Admin Panel,187,70,8.7
+2024-08,Enterprise,Dashboard,2549,950,4.1
+2024-08,Enterprise,Reports,2351,966,12.8
+2024-08,Enterprise,API Access,1255,723,12.6
+2024-08,Enterprise,Exports,2076,874,7.4
+2024-08,Enterprise,Integrations,862,337,7.0
+2024-08,Enterprise,Admin Panel,499,206,6.1
+2024-09,Starter,Dashboard,167,88,6.4
+2024-09,Starter,Reports,137,49,13.9
+2024-09,Starter,Exports,118,55,11.9
+2024-09,Starter,Admin Panel,39,16,13.8
+2024-09,Growth,Dashboard,646,274,3.9
+2024-09,Growth,Reports,752,269,7.5
+2024-09,Growth,API Access,444,139,3.6
+2024-09,Growth,Exports,429,205,10.1
+2024-09,Growth,Integrations,198,112,8.5
+2024-09,Growth,Admin Panel,162,68,9.5
+2024-09,Enterprise,Dashboard,3262,1074,2.0
+2024-09,Enterprise,Reports,2258,993,4.4
+2024-09,Enterprise,API Access,1600,607,6.7
+2024-09,Enterprise,Exports,2126,735,12.2
+2024-09,Enterprise,Integrations,902,273,13.4
+2024-09,Enterprise,Admin Panel,490,226,6.9
+2024-10,Starter,Dashboard,219,74,2.9
+2024-10,Starter,Reports,143,69,3.3
+2024-10,Starter,Exports,123,54,3.7
+2024-10,Starter,Admin Panel,37,14,10.4
+2024-10,Growth,Dashboard,905,349,14.8
+2024-10,Growth,Reports,634,215,3.8
+2024-10,Growth,API Access,434,195,2.5
+2024-10,Growth,Exports,422,219,13.5
+2024-10,Growth,Integrations,222,86,7.2
+2024-10,Growth,Admin Panel,180,63,2.5
+2024-10,Enterprise,Dashboard,3176,1071,13.2
+2024-10,Enterprise,Reports,1965,1034,5.6
+2024-10,Enterprise,API Access,1679,581,7.2
+2024-10,Enterprise,Exports,1756,884,6.4
+2024-10,Enterprise,Integrations,787,394,6.8
+2024-10,Enterprise,Admin Panel,671,212,3.1
+2024-11,Starter,Dashboard,193,77,14.9
+2024-11,Starter,Reports,139,57,3.3
+2024-11,Starter,Exports,111,43,7.8
+2024-11,Starter,Admin Panel,43,13,7.8
+2024-11,Growth,Dashboard,783,356,13.9
+2024-11,Growth,Reports,669,247,10.3
+2024-11,Growth,API Access,446,124,10.7
+2024-11,Growth,Exports,461,193,11.7
+2024-11,Growth,Integrations,207,73,13.0
+2024-11,Growth,Admin Panel,171,62,3.6
+2024-11,Enterprise,Dashboard,2683,1287,6.7
+2024-11,Enterprise,Reports,2831,735,4.0
+2024-11,Enterprise,API Access,1469,561,7.8
+2024-11,Enterprise,Exports,1495,589,6.8
+2024-11,Enterprise,Integrations,833,320,14.5
+2024-11,Enterprise,Admin Panel,486,202,8.7

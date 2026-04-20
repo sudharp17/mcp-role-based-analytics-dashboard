@@ -1,0 +1,121 @@
+deal_id,company,rep_name,region,plan,stage,deal_value,close_date,created_date
+D1000,Horizon SaaS,Bob Martinez,West,Enterprise,Prospecting,73600.0,2024-11-23,2024-09-01
+D1001,Greenleaf Inc,Bob Martinez,West,Starter,Negotiation,5800.0,2024-02-14,2024-01-01
+D1002,Horizon SaaS,David Kim,Central,Enterprise,Closed Won,90900.0,2024-04-11,2024-03-28
+D1003,Greenleaf Inc,Carol White,West,Growth,Negotiation,23100.0,2024-03-22,2024-02-26
+D1004,Blue Ridge Systems,David Kim,West,Growth,Prospecting,29600.0,2024-07-13,2024-05-12
+D1005,Lunar Data,Eva Rossi,East,Enterprise,Negotiation,95600.0,2024-02-10,2024-01-19
+D1006,Horizon SaaS,Alice Chen,International,Growth,Negotiation,37200.0,2024-01-24,2024-01-01
+D1007,Lunar Data,Bob Martinez,Central,Growth,Negotiation,20800.0,2024-08-20,2024-07-28
+D1008,Finova Group,David Kim,International,Enterprise,Negotiation,102700.0,2024-11-07,2024-09-20
+D1009,Blue Ridge Systems,Bob Martinez,West,Starter,Negotiation,10000.0,2024-11-23,2024-09-30
+D1010,Summit Retail,Carol White,East,Starter,Qualified,11400.0,2024-07-24,2024-05-08
+D1011,Indigo Cloud,Bob Martinez,East,Enterprise,Closed Won,85400.0,2024-07-21,2024-04-27
+D1012,Summit Retail,David Kim,Central,Enterprise,Qualified,83400.0,2024-10-02,2024-08-21
+D1013,Delta Analytics,Bob Martinez,East,Starter,Proposal,10400.0,2024-03-11,2024-01-03
+D1014,Orbit CRM,Eva Rossi,Central,Growth,Prospecting,29400.0,2024-11-01,2024-08-09
+D1015,Redwood Solutions,Carol White,Central,Starter,Negotiation,10000.0,2024-01-06,2024-01-01
+D1016,Indigo Cloud,Eva Rossi,East,Growth,Proposal,17600.0,2024-05-30,2024-03-13
+D1017,Quantum Leap,Eva Rossi,East,Growth,Closed Won,34300.0,2024-02-24,2024-01-22
+D1018,Quantum Leap,Alice Chen,Central,Enterprise,Closed Won,117000.0,2024-07-10,2024-04-25
+D1019,Junction Labs,Bob Martinez,West,Growth,Prospecting,35100.0,2024-01-10,2024-01-01
+D1020,Cascade Tech,Eva Rossi,East,Starter,Closed Lost,10300.0,2024-10-17,2024-09-17
+D1021,Quantum Leap,Eva Rossi,International,Enterprise,Proposal,66600.0,2024-12-03,2024-10-23
+D1022,Junction Labs,David Kim,Central,Enterprise,Closed Won,68900.0,2024-10-03,2024-07-25
+D1023,Kestrel AI,Alice Chen,East,Starter,Proposal,7000.0,2024-09-21,2024-06-24
+D1024,Horizon SaaS,Alice Chen,West,Enterprise,Prospecting,96400.0,2024-04-22,2024-02-26
+D1025,Greenleaf Inc,Eva Rossi,East,Growth,Proposal,30900.0,2024-02-06,2024-01-01
+D1026,Greenleaf Inc,Alice Chen,West,Growth,Proposal,33600.0,2024-10-22,2024-08-14
+D1027,Blue Ridge Systems,Alice Chen,West,Growth,Proposal,34800.0,2024-06-30,2024-04-26
+D1028,Greenleaf Inc,Eva Rossi,International,Starter,Closed Won,7200.0,2024-06-22,2024-05-22
+D1029,Cascade Tech,David Kim,West,Growth,Qualified,22500.0,2024-08-04,2024-07-15
+D1030,Horizon SaaS,Bob Martinez,International,Starter,Closed Lost,11800.0,2024-11-29,2024-09-14
+D1031,Finova Group,David Kim,West,Growth,Qualified,35500.0,2024-09-03,2024-07-02
+D1032,Redwood Solutions,David Kim,East,Growth,Closed Lost,23200.0,2024-05-15,2024-04-07
+D1033,Redwood Solutions,Alice Chen,Central,Starter,Qualified,9300.0,2024-05-31,2024-05-10
+D1034,Quantum Leap,Bob Martinez,West,Enterprise,Negotiation,114800.0,2024-01-26,2024-01-01
+D1035,Horizon SaaS,David Kim,West,Starter,Closed Won,9400.0,2024-02-11,2024-01-01
+D1036,Nexus Platform,Eva Rossi,Central,Starter,Negotiation,9600.0,2024-05-06,2024-03-20
+D1037,Meridian Health,Bob Martinez,Central,Growth,Negotiation,22300.0,2024-04-14,2024-02-02
+D1038,Titan Logistics,Eva Rossi,West,Starter,Closed Lost,5700.0,2024-06-10,2024-05-18
+D1039,Lunar Data,Alice Chen,East,Growth,Qualified,20100.0,2024-10-02,2024-08-02
+D1040,Titan Logistics,Eva Rossi,West,Enterprise,Qualified,101000.0,2024-05-25,2024-03-02
+D1041,Echo Ventures,Carol White,West,Starter,Closed Lost,11600.0,2024-06-02,2024-05-06
+D1042,Kestrel AI,Bob Martinez,Central,Growth,Qualified,29600.0,2024-10-10,2024-07-24
+D1043,Nexus Platform,Carol White,West,Starter,Qualified,6200.0,2024-09-07,2024-08-24
+D1044,Finova Group,David Kim,International,Enterprise,Closed Won,118700.0,2024-06-19,2024-03-26
+D1045,Redwood Solutions,Alice Chen,Central,Enterprise,Prospecting,113900.0,2024-01-05,2024-01-01
+D1046,Lunar Data,Alice Chen,Central,Starter,Prospecting,5900.0,2024-10-09,2024-08-30
+D1047,Redwood Solutions,David Kim,East,Starter,Qualified,7900.0,2024-12-15,2024-11-01
+D1048,Acme Corp,Bob Martinez,Central,Starter,Closed Lost,11200.0,2024-03-24,2024-01-18
+D1049,Delta Analytics,David Kim,West,Starter,Closed Won,7300.0,2024-12-08,2024-09-25
+D1050,Horizon SaaS,Bob Martinez,West,Growth,Qualified,24500.0,2024-04-23,2024-03-16
+D1051,Indigo Cloud,Carol White,International,Starter,Qualified,11800.0,2024-07-23,2024-05-02
+D1052,Indigo Cloud,Bob Martinez,Central,Starter,Closed Lost,11200.0,2024-06-18,2024-05-31
+D1053,Kestrel AI,David Kim,West,Growth,Negotiation,32100.0,2024-02-25,2024-01-01
+D1054,Acme Corp,Eva Rossi,East,Starter,Qualified,10100.0,2024-10-22,2024-08-23
+D1055,Titan Logistics,Carol White,West,Enterprise,Prospecting,114900.0,2024-08-08,2024-06-17
+D1056,Junction Labs,Eva Rossi,East,Growth,Qualified,24000.0,2024-09-16,2024-08-09
+D1057,Finova Group,Eva Rossi,Central,Growth,Negotiation,31000.0,2024-08-03,2024-05-30
+D1058,Nexus Platform,Eva Rossi,Central,Growth,Closed Won,23200.0,2024-10-07,2024-07-26
+D1059,Finova Group,Alice Chen,Central,Starter,Proposal,8900.0,2024-08-14,2024-05-27
+D1060,Horizon SaaS,Carol White,East,Growth,Negotiation,19400.0,2024-12-05,2024-10-27
+D1061,Titan Logistics,Alice Chen,International,Starter,Prospecting,11900.0,2024-03-16,2024-01-09
+D1062,Pinnacle Ops,David Kim,East,Enterprise,Negotiation,100600.0,2024-11-18,2024-10-17
+D1063,Horizon SaaS,Bob Martinez,International,Starter,Negotiation,10600.0,2024-12-01,2024-11-11
+D1064,Orbit CRM,Eva Rossi,Central,Starter,Qualified,8500.0,2024-10-12,2024-08-03
+D1065,Redwood Solutions,David Kim,East,Enterprise,Closed Won,83300.0,2024-11-09,2024-08-27
+D1066,Indigo Cloud,Eva Rossi,International,Starter,Qualified,11000.0,2024-08-18,2024-07-05
+D1067,Indigo Cloud,Carol White,Central,Enterprise,Proposal,74300.0,2024-05-20,2024-02-27
+D1068,Echo Ventures,Bob Martinez,West,Starter,Prospecting,8100.0,2024-02-11,2024-01-01
+D1069,Greenleaf Inc,David Kim,International,Growth,Qualified,25800.0,2024-07-27,2024-04-30
+D1070,Acme Corp,Carol White,Central,Enterprise,Prospecting,80300.0,2024-12-22,2024-10-20
+D1071,Titan Logistics,Bob Martinez,International,Enterprise,Proposal,91000.0,2024-08-02,2024-06-21
+D1072,Meridian Health,Bob Martinez,International,Starter,Proposal,8100.0,2024-05-19,2024-04-19
+D1073,Acme Corp,Alice Chen,International,Growth,Proposal,29300.0,2024-11-14,2024-10-14
+D1074,Greenleaf Inc,David Kim,Central,Growth,Qualified,25100.0,2024-08-24,2024-06-28
+D1075,Cascade Tech,David Kim,West,Growth,Qualified,22500.0,2024-07-13,2024-04-21
+D1076,Cascade Tech,Alice Chen,West,Growth,Closed Lost,22000.0,2024-01-27,2024-01-01
+D1077,Echo Ventures,David Kim,West,Enterprise,Closed Won,65800.0,2024-04-12,2024-01-17
+D1078,Finova Group,Eva Rossi,West,Growth,Proposal,32800.0,2024-04-21,2024-03-18
+D1079,Summit Retail,David Kim,International,Starter,Prospecting,11500.0,2024-06-08,2024-04-30
+D1080,Junction Labs,Eva Rossi,West,Enterprise,Negotiation,71500.0,2024-02-08,2024-01-01
+D1081,Cascade Tech,Eva Rossi,Central,Growth,Qualified,30700.0,2024-01-22,2024-01-07
+D1082,Lunar Data,David Kim,East,Starter,Closed Won,8400.0,2024-08-03,2024-05-26
+D1083,Redwood Solutions,David Kim,International,Enterprise,Closed Won,73300.0,2024-03-31,2024-01-22
+D1084,Cascade Tech,Carol White,International,Starter,Qualified,10900.0,2024-10-30,2024-09-15
+D1085,Acme Corp,David Kim,Central,Enterprise,Negotiation,80300.0,2024-08-25,2024-07-19
+D1086,Titan Logistics,Carol White,West,Growth,Qualified,24300.0,2024-09-06,2024-06-18
+D1087,Redwood Solutions,Bob Martinez,International,Enterprise,Prospecting,82000.0,2024-04-07,2024-01-22
+D1088,Meridian Health,Bob Martinez,Central,Starter,Closed Won,7500.0,2024-08-17,2024-05-21
+D1089,Redwood Solutions,Carol White,Central,Enterprise,Proposal,78000.0,2024-07-07,2024-04-26
+D1090,Greenleaf Inc,Carol White,West,Starter,Qualified,6400.0,2024-05-18,2024-02-26
+D1091,Indigo Cloud,Eva Rossi,Central,Starter,Qualified,10300.0,2024-12-19,2024-11-23
+D1092,Acme Corp,Eva Rossi,East,Growth,Qualified,21100.0,2024-04-09,2024-02-20
+D1093,Echo Ventures,David Kim,West,Enterprise,Closed Lost,74700.0,2024-01-24,2024-01-09
+D1094,Finova Group,Alice Chen,Central,Growth,Qualified,26300.0,2024-10-20,2024-08-06
+D1095,Summit Retail,Alice Chen,East,Growth,Closed Won,27300.0,2024-02-28,2024-01-26
+D1096,Delta Analytics,Eva Rossi,International,Starter,Closed Lost,12000.0,2024-10-15,2024-07-17
+D1097,Orbit CRM,Carol White,International,Enterprise,Qualified,80300.0,2024-11-12,2024-09-20
+D1098,Delta Analytics,Bob Martinez,East,Enterprise,Negotiation,117400.0,2024-10-18,2024-09-01
+D1099,Cascade Tech,Bob Martinez,West,Starter,Prospecting,6700.0,2024-12-04,2024-09-29
+D1100,Horizon SaaS,Carol White,Central,Growth,Negotiation,23300.0,2024-08-18,2024-06-07
+D1101,Summit Retail,Bob Martinez,International,Growth,Negotiation,33300.0,2024-02-06,2024-01-09
+D1102,Echo Ventures,Alice Chen,West,Starter,Qualified,11400.0,2024-10-05,2024-08-31
+D1103,Orbit CRM,Alice Chen,International,Enterprise,Negotiation,115000.0,2024-06-06,2024-04-15
+D1104,Pinnacle Ops,David Kim,West,Growth,Proposal,27500.0,2024-12-24,2024-09-25
+D1105,Indigo Cloud,Alice Chen,West,Enterprise,Closed Won,76600.0,2024-01-21,2024-01-01
+D1106,Acme Corp,Carol White,West,Enterprise,Closed Won,93600.0,2024-12-11,2024-11-05
+D1107,Finova Group,Eva Rossi,International,Growth,Proposal,35800.0,2024-08-28,2024-06-13
+D1108,Delta Analytics,Bob Martinez,Central,Growth,Proposal,24200.0,2024-02-16,2024-01-01
+D1109,Redwood Solutions,Alice Chen,International,Enterprise,Proposal,116500.0,2024-12-21,2024-11-26
+D1110,Meridian Health,Eva Rossi,West,Starter,Qualified,11800.0,2024-06-10,2024-03-19
+D1111,Titan Logistics,David Kim,International,Starter,Proposal,8900.0,2024-08-24,2024-08-04
+D1112,Orbit CRM,David Kim,West,Starter,Qualified,11500.0,2024-04-14,2024-03-28
+D1113,Junction Labs,Eva Rossi,West,Starter,Negotiation,10100.0,2024-11-18,2024-08-26
+D1114,Delta Analytics,Bob Martinez,International,Starter,Prospecting,8600.0,2024-07-27,2024-06-06
+D1115,Pinnacle Ops,Bob Martinez,International,Growth,Closed Won,34200.0,2024-09-17,2024-06-25
+D1116,Echo Ventures,Alice Chen,Central,Enterprise,Proposal,88500.0,2024-03-15,2024-01-08
+D1117,Acme Corp,Carol White,Central,Enterprise,Closed Lost,73100.0,2024-06-23,2024-03-26
+D1118,Orbit CRM,Eva Rossi,International,Growth,Closed Lost,34800.0,2024-10-23,2024-08-26
+D1119,Kestrel AI,Bob Martinez,East,Enterprise,Negotiation,80100.0,2024-06-19,2024-03-24

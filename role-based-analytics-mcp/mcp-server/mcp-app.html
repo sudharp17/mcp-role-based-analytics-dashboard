@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Hub</title>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #2d3148;
+    }
+
+    header h1 { font-size: 17px; font-weight: 600; color: #a78bfa; }
+    .badge {
+      font-size: 11px; background: #2d1f63; color: #a78bfa;
+      padding: 3px 8px; border-radius: 12px; border: 1px solid #4c3a9e;
+    }
+
+    .layout { display: grid; grid-template-columns: 240px 1fr; gap: 20px; }
+
+    /* Controls */
+    .controls {
+      display: flex; flex-direction: column; gap: 16px;
+    }
+
+    .control-group label {
+      display: block; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.8px; text-transform: uppercase;
+      color: #64748b; margin-bottom: 6px;
+    }
+
+    select {
+      width: 100%; padding: 8px 10px; border-radius: 6px;
+      background: #0f1117; border: 1px solid #2d3148;
+      color: #e2e8f0; font-size: 13px; cursor: pointer; outline: none;
+    }
+    select:focus { border-color: #7c3aed; }
+
+    .btn-run {
+      width: 100%; padding: 10px; border-radius: 6px; border: none;
+      background: #7c3aed; color: white; font-weight: 600;
+      font-size: 13px; cursor: pointer; transition: background 0.15s;
+    }
+    .btn-run:hover { background: #6d28d9; }
+    .btn-run:disabled { background: #374151; color: #6b7280; cursor: not-allowed; }
+
+    .role-info {
+      font-size: 12px; color: #94a3b8; line-height: 1.5;
+      background: #13161f; border: 1px solid #1e2235;
+      border-radius: 6px; padding: 10px; display: none;
+    }
+    .role-info strong { color: #a78bfa; display: block; margin-bottom: 4px; }
+
+    /* Cards */
+    .card {
+      background: #1a1d27; border: 1px solid #2d3148;
+      border-radius: 10px; padding: 20px;
+    }
+
+    .card-header {
+      display: flex; justify-content: space-between;
+      align-items: flex-start; margin-bottom: 14px;
+    }
+
+    .card-title { font-size: 14px; font-weight: 600; color: #e2e8f0; }
+    .card-subtitle { font-size: 12px; color: #64748b; margin-top: 3px; }
+    .stat-value { font-size: 22px; font-weight: 700; color: #a78bfa; text-align: right; }
+    .stat-label { font-size: 11px; color: #64748b; text-align: right; }
+
+    #chart-container { min-height: 280px; }
+    .drill-hint { font-size: 11px; color: #475569; margin-top: 8px; text-align: center; display: none; }
+
+    /* Access denied */
+    .access-denied {
+      display: none; background: #1f0a0a; border: 1px solid #7f1d1d;
+      border-radius: 8px; padding: 14px 16px; color: #fca5a5;
+      align-items: flex-start; gap: 10px;
+    }
+    .access-denied.visible { display: flex; }
+    .access-denied .msg strong { display: block; margin-bottom: 3px; color: #f87171; font-size: 13px; }
+    .access-denied .msg span { font-size: 12px; }
+
+    /* Drilldown */
+    .drilldown-panel { display: none; }
+    .drilldown-panel.visible { display: block; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th {
+      text-align: left; padding: 7px 10px; background: #13161f;
+      color: #64748b; font-weight: 600; letter-spacing: 0.5px;
+      text-transform: uppercase; font-size: 11px;
+      border-bottom: 1px solid #2d3148;
+    }
+    td { padding: 7px 10px; border-bottom: 1px solid #1e2235; color: #cbd5e1; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #1e2235; }
+
+    /* Audit */
+    .section-title {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.8px;
+      text-transform: uppercase; color: #64748b; margin-bottom: 10px;
+    }
+
+    .audit-list { display: flex; flex-direction: column; gap: 5px; max-height: 200px; overflow-y: auto; }
+    .audit-item {
+      display: grid; grid-template-columns: 80px 80px 120px 1fr 16px;
+      gap: 8px; align-items: center; font-size: 11px;
+      padding: 6px 10px; background: #13161f;
+      border-radius: 4px; border: 1px solid #1e2235;
+    }
+    .audit-item .ts { color: #475569; font-family: monospace; }
+    .role-tag {
+      padding: 2px 7px; border-radius: 10px; font-weight: 600;
+      font-size: 10px; text-transform: uppercase; text-align: center;
+    }
+    .role-sales_ops { background: #1e3a5f; color: #60a5fa; }
+    .role-finance { background: #1a3328; color: #34d399; }
+    .role-system { background: #1e1e2e; color: #64748b; }
+    .audit-item .action { color: #c4b5fd; font-family: monospace; font-size: 10px; }
+    .audit-item .detail { color: #64748b; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .status-ok { color: #34d399; }
+    .status-fail { color: #f87171; }
+
+    /* Loading */
+    .loading { display: none; align-items: center; justify-content: center; min-height: 160px; color: #64748b; gap: 10px; font-size: 13px; }
+    .loading.visible { display: flex; }
+    .spinner { width: 16px; height: 16px; border: 2px solid #2d3148; border-top-color: #7c3aed; border-radius: 50%; animation: spin 0.7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .empty-state { color: #475569; font-size: 13px; text-align: center; padding: 40px 0; }
+
+    .main { display: flex; flex-direction: column; gap: 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Analytics Hub</h1>
+  <span class="badge">MCP App</span>
+</header>
+
+<div class="layout">
+
+  <aside class="controls">
+    <div class="control-group">
+      <label>Role</label>
+      <select id="role-select">
+        <option value="">— Select a role —</option>
+      </select>
+    </div>
+
+    <div class="role-info" id="role-info">
+      <strong id="role-info-label"></strong>
+      <span id="role-info-desc"></span>
+    </div>
+
+    <div class="control-group">
+      <label>Metric</label>
+      <select id="metric-select" disabled>
+        <option value="">— Select a metric —</option>
+      </select>
+    </div>
+
+    <div class="control-group" id="group-by-group" style="display:none">
+      <label>Group By</label>
+      <select id="group-by-select"></select>
+    </div>
+
+    <button class="btn-run" id="run-btn" disabled>Run Analysis</button>
+  </aside>
+
+  <main class="main">
+
+    <div class="access-denied" id="access-denied">
+      <span>🔒</span>
+      <div class="msg">
+        <strong>Access Denied</strong>
+        <span id="access-denied-msg"></span>
+      </div>
+    </div>
+
+    <div class="card" id="chart-card" style="display:none">
+      <div class="card-header">
+        <div>
+          <div class="card-title" id="chart-title">—</div>
+          <div class="card-subtitle" id="chart-subtitle">—</div>
+        </div>
+        <div>
+          <div class="stat-value" id="stat-value">—</div>
+          <div class="stat-label">Total</div>
+        </div>
+      </div>
+      <div class="loading" id="loading"><div class="spinner"></div> Running…</div>
+      <div id="chart-container"></div>
+      <div class="drill-hint" id="drill-hint">Click a bar or slice to drill down</div>
+    </div>
+
+    <div class="card drilldown-panel" id="drilldown-panel">
+      <div class="card-header">
+        <div>
+          <div class="card-title" id="drilldown-title">Drill-Down</div>
+          <div class="card-subtitle" id="drilldown-subtitle"></div>
+        </div>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead id="drilldown-thead"></thead>
+          <tbody id="drilldown-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="empty-state" id="empty-state">Select a role and metric to begin</div>
+
+    <div class="card">
+      <div class="section-title">Audit Log <span id="audit-count" style="color:#475569;font-weight:400"></span></div>
+      <div class="audit-list" id="audit-list">
+        <div style="color:#475569;font-size:12px;padding:6px">No activity yet.</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script type="module" src="/src/mcp-app.js"></script>
+</body>
+</html>
