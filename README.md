@@ -3,7 +3,16 @@ This is the repository for the LinkedIn Learning course `MCP Apps with Claude Co
 
 ![course-name-alt-text][lil-thumbnail-url] 
 
-_See the readme file in the main branch for updated instructions and information._
+
+MCP Apps add graphical interfaces to the connective power of the Model Context Protocol (MCP). In this course, author and data science leader Lillian Pierson teaches you how to build an MCP App that renders an interactive analytics dashboard inside a Claude Code MCP host while enforcing enterprise-style governance patterns. Rather than focusing on generic chat-to-SQL workflows, Lillian shows you how to architect a controlled AI layer in front of business data systems. By the end of this course, you’ll have created a functioning MCP server, a UI resource that renders inside the MCP host, an interactive analytics dashboard, role-based data access enforcement, and an audit log of tool usage. The dashboard analyzes simulated enterprise data provided as CSV files (CRM, billing, product usage, and support), representing exports from real-world business systems.
+
+## Learning objectives
+- Design approved, schema-based analytics tools that expose metrics instead of raw queries, aligned with enterprise governance patterns.
+- Implement role-aware permissions that control which metrics, filters, and drill-downs users can access.
+- Render a true MCP App UI with metric selection, filters, and consistent chart outputs driven by tool results.
+- Enable interactive drill-downs while logging every tool invocation for transparency, traceability, and compliance.
+
+See the readme file in the main branch for updated instructions and information._
 ## Instructions
 This repository has branches for each of the videos in the course. You can use the branch pop up menu in github to switch to a specific branch and take a look at the course at that stage, or you can add `/tree/BRANCH_NAME` to the URL to go to the branch you want to access.
 
@@ -31,6 +40,6 @@ To resolve this issue:
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
 
-[lil-course-url]: https://www.linkedin.com/learning/
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D4E0DAQG0eDHsyOSqTA/learning-public-crop_675_1200/B4EZVdqqdwHUAY-/0/1741033220778?e=2147483647&v=beta&t=FxUDo6FA8W8CiFROwqfZKL_mzQhYx9loYLfjN-LNjgA
+[lil-course-url]: https://www.linkedin.com/learning/mcp-apps-with-claude-code-build-an-interactive-analytics-dashboard
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQEc0GGP4EXmyw/learning-public-crop_675_1200/B56Z5MAKERIEAY-/0/1779391570462?e=2147483647&v=beta&t=Du5lzxIshSQ6MHZoSqUOgQ7hFmgTMdL3qCkD3S6P0qQ
 
