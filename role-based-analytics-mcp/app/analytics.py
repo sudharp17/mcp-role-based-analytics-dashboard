@@ -83,10 +83,125 @@ def pipeline_value_drilldown(segment: str, segment_field: str = "stage") -> dict
 
 
 # ── monthly_revenue ────────────────────────────────────────────────────────────
-# TODO: implement in Video 7 with Claude Code
+def monthly_revenue(group_by: str = "month", filters: dict = None) -> dict:
+    """Monthly recurring revenue grouped by month or plan."""
+    df = _load("billing_revenue")
+
+    if filters:
+        if "plan" in filters:
+            df = df[df["plan"] == filters["plan"]]
+
+    valid_groups = ["month", "plan"]
+    if group_by not in valid_groups:
+        group_by = "month"
+
+    grouped = df.groupby(group_by)["mrr"].sum().reset_index()
+    grouped.columns = ["label", "value"]
+    if group_by != "month":
+        grouped = grouped.sort_values("value", ascending=False)
+
+    return {
+        "metric": "monthly_revenue",
+        "group_by": group_by,
+        "total": float(df["mrr"].sum()),
+        "rows": grouped.to_dict(orient="records"),
+        "chart_type": "line" if group_by == "month" else "bar",
+        "x_label": "Month" if group_by == "month" else "Plan",
+        "y_label": "Monthly Recurring Revenue ($)",
+    }
+
+
+def monthly_revenue_drilldown(segment: str) -> dict:
+    """Show billing rows matching a plan or month."""
+    df = _load("billing_revenue")
+    df = df[(df["plan"] == segment) | (df["month"] == segment)]
+
+    return {
+        "metric": "monthly_revenue",
+        "segment": segment,
+        "rows": df[["month", "plan", "mrr", "active_accounts", "churned_accounts"]].to_dict(orient="records"),
+        "count": len(df),
+    }
 
 # ── active_accounts ────────────────────────────────────────────────────────────
-# TODO: implement in Video 7 with Claude Code
+def active_accounts(group_by: str = "plan", filters: dict = None) -> dict:
+    """Active customer accounts grouped by plan or month."""
+    df = _load("billing_revenue")
+
+    if filters:
+        if "plan" in filters:
+            df = df[df["plan"] == filters["plan"]]
+
+    valid_groups = ["plan", "month"]
+    if group_by not in valid_groups:
+        group_by = "plan"
+
+    grouped = df.groupby(group_by)["active_accounts"].sum().reset_index()
+    grouped.columns = ["label", "value"]
+    if group_by != "month":
+        grouped = grouped.sort_values("value", ascending=False)
+
+    return {
+        "metric": "active_accounts",
+        "group_by": group_by,
+        "total": float(df["active_accounts"].sum()),
+        "rows": grouped.to_dict(orient="records"),
+        "chart_type": "bar" if group_by == "plan" else "line",
+        "x_label": "Plan" if group_by == "plan" else "Month",
+        "y_label": "Active Accounts",
+    }
+
+
+def active_accounts_drilldown(segment: str) -> dict:
+    """Show billing rows matching a plan or month."""
+    df = _load("billing_revenue")
+    df = df[(df["plan"] == segment) | (df["month"] == segment)]
+
+    return {
+        "metric": "active_accounts",
+        "segment": segment,
+        "rows": df[["month", "plan", "active_accounts", "churned_accounts"]].to_dict(orient="records"),
+        "count": len(df),
+    }
 
 # ── usage_by_plan ──────────────────────────────────────────────────────────────
-# TODO: implement in Video 7 with Claude Code
+def usage_by_plan(group_by: str = "plan", filters: dict = None) -> dict:
+    """Product usage events grouped by plan or feature."""
+    df = _load("product_usage")
+
+    if filters:
+        if "plan" in filters:
+            df = df[df["plan"] == filters["plan"]]
+        if "feature" in filters:
+            df = df[df["feature"] == filters["feature"]]
+
+    valid_groups = ["plan", "feature"]
+    if group_by not in valid_groups:
+        group_by = "plan"
+
+    grouped = df.groupby(group_by)["total_events"].sum().reset_index()
+    grouped.columns = ["label", "value"]
+    grouped = grouped.sort_values("value", ascending=False)
+
+    return {
+        "metric": "usage_by_plan",
+        "group_by": group_by,
+        "total": float(df["total_events"].sum()),
+        "rows": grouped.to_dict(orient="records"),
+        "chart_type": "pie" if group_by == "plan" else "bar",
+        "x_label": "Plan" if group_by == "plan" else "Feature",
+        "y_label": "Total Events",
+    }
+
+
+def usage_by_plan_drilldown(segment: str) -> dict:
+    """Show usage rows matching a plan or feature."""
+    df = _load("product_usage")
+    df = df[(df["plan"] == segment) | (df["feature"] == segment)]
+
+    return {
+        "metric": "usage_by_plan",
+        "segment": segment,
+        "rows": df[["month", "plan", "feature", "total_events"]].to_dict(orient="records"),
+        "count": len(df),
+    }

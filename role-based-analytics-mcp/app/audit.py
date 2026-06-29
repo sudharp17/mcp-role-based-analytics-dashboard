@@ -21,8 +21,20 @@ def log_event(role: str, action: str, inputs: dict, success: bool, message: str 
     Writes a JSONL line with: timestamp, role, action, inputs, success, message.
     Never raises — log failures are silently swallowed.
     """
-    # TODO (Video 8): implement
-    pass
+    try:
+        _ensure_log_dir()
+        entry = {
+            "timestamp": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "role": role,
+            "action": action,
+            "inputs": inputs,
+            "success": success,
+            "message": message or "",
+        }
+        with open(LOG_FILE, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps(entry) + "\n")
+    except Exception:
+        pass
 
 
 def get_recent_events(limit: int = 20) -> list:
@@ -31,8 +43,24 @@ def get_recent_events(limit: int = 20) -> list:
     Skips lines that fail to parse.
     Returns empty list if the file does not exist.
     """
-    # TODO (Video 8): implement
-    return []
+    if not os.path.exists(LOG_FILE):
+        return []
+
+    events = []
+    try:
+        with open(LOG_FILE, "r", encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    events.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+    except Exception:
+        return []
+
+    return list(reversed(events[-limit:]))
 
 
 def clear_log():
